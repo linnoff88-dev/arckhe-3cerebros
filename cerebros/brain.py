@@ -1,6 +1,6 @@
 """Brain — a API pública do 3cerebros.
 
-O contrato mínimo que qualquer host (intelecto, openpcbot, cerebro-inema, um
+O contrato mínimo que qualquer host (intelecto, openpcbot, cerebro-arckhe, um
 agente de terceiros) precisa conhecer pra incorporar o cérebro:
 
     brain = Brain("~/.cerebros")
