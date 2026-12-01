@@ -9,7 +9,7 @@ description = "Um cérebro de IA com 3 cérebros (Projeto/Self/Conhecimento) —
 readme = "README.md"
 requires-python = ">=3.10"
 license = { text = "MIT" }
-authors = [{ name = "INEMA" }]
+authors = [{ name = "ARCKHé AI" }]
 keywords = ["second-brain", "memory", "agent", "pkm", "sqlite", "fts5", "mcp"]
 dependencies = []  # núcleo: só stdlib (sqlite3). Conectores/LLM são plugados pelo host.
 
@@ -20,7 +20,7 @@ mcp = ["mcp>=1.0"]            # só pra subir o MCP server (cerebros mcp)
 cerebros = "cerebros.cli:main"
 
 [project.urls]
-Homepage = "https://github.com/inematds/3cerebros"
+Homepage = "https://github.com/linnoff88-dev/arckhe-3cerebros"
 
 [tool.setuptools]
 packages = ["cerebros", "cerebros.ingest", "cerebros.mcp"]

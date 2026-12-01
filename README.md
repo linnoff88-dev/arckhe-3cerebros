@@ -1,3 +1,5 @@
+[![arckhe-3cerebros — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-3cerebros/)
+
 <div align="center">
 
 # 🧠🧠🧠 3cerebros
@@ -25,7 +27,7 @@ necessidades opostas** — em vez de um monte só que incha:
 Mais o diferencial que nenhum outro segundo cérebro tem: uma **política de
 automação** (o que o cérebro pode fazer sozinho vs pedir confirmação).
 
-> A pesquisa e o racional estão em [linnoff88-dev/arckhe-2cerebrox](https://github.com/linnoff88-dev/arckhe-2cerebrox).
+> A pesquisa e o racional estão em [linnoff88-dev/2cerebrox](https://github.com/linnoff88-dev/2cerebrox).
 
 ## Status: operacional (F1–F4, menos SDK TS)
 
@@ -107,5 +109,5 @@ python -m pytest -q          # ou: python tests/test_smoke.py
 ---
 
 <div align="center">
-Um projeto <a href="https://linnoff88-dev.github.io/arckhe-3cerebros">ARCKHé AI</a>
+Um projeto <a href="https://linnoff88-dev.github.io/arckhe-3cerebros">ARCKHÉ AI</a>
 </div>
