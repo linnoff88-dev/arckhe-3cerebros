@@ -27,7 +27,7 @@ necessidades opostas** — em vez de um monte só que incha:
 Mais o diferencial que nenhum outro segundo cérebro tem: uma **política de
 automação** (o que o cérebro pode fazer sozinho vs pedir confirmação).
 
-> A pesquisa e o racional estão em [linnoff88-dev/2cerebrox](https://github.com/linnoff88-dev/2cerebrox).
+> A pesquisa e o racional estão em [linnoff88-dev/2cerebrox](https://github.com/linnoff88-dev/arckhe-2cerebrox).
 
 ## Status: operacional (F1–F4, menos SDK TS)
 
