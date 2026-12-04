@@ -109,5 +109,5 @@ python -m pytest -q          # ou: python tests/test_smoke.py
 ---
 
 <div align="center">
-Um projeto <a href="https://linnoff88-dev.github.io/arckhe-3cerebros">ARCKHÉ AI</a>
+Um projeto <a href="https://linnoff88-dev.github.io/arckhe-3cerebros">Arckhé</a>
 </div>
